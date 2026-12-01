@@ -1,0 +1,88 @@
+# 本地设计参考
+
+来源：[VoltAgent/awesome-design-md 固定快照](https://github.com/VoltAgent/awesome-design-md/tree/fcc70284932276d085f01ef9f83edde90b1258cb)。文件保留上游原文，见 [MIT 许可](LICENSE)。
+
+- [1win](design-md/1win/DESIGN.md) Crypto casino and sportsbook. Near-black canvas, vivid green action color, dense game-tile rails
+- [airbnb](design-md/airbnb/DESIGN.md) Travel marketplace. Warm coral accent, photography-driven, rounded UI
+- [airtable](design-md/airtable/DESIGN.md) Spreadsheet-database hybrid. Colorful, friendly, structured data aesthetic
+- [aljazeera](design-md/aljazeera/DESIGN.md) Global news network. Flat white paper, dense Roboto headlines, orange signature and live red
+- [apple](design-md/apple/DESIGN.md) Consumer electronics. Premium white space, SF Pro, cinematic imagery
+- [binance](design-md/binance/DESIGN.md) Crypto exchange. Bold Binance Yellow on monochrome, trading-floor urgency
+- [bmw-m](design-md/bmw-m/DESIGN.md) Performance automotive. Motorsport-inspired contrast, M color accents, precision-driven layout
+- [bmw](design-md/bmw/DESIGN.md) Luxury automotive. Dark premium surfaces, precise German engineering aesthetic
+- [bugatti](design-md/bugatti/DESIGN.md) Luxury hypercar. Cinema-black canvas, monochrome austerity, monumental display type
+- [cal](design-md/cal/DESIGN.md) Open-source scheduling. Clean neutral UI, developer-oriented simplicity
+- [claude](design-md/claude/DESIGN.md) Anthropic's AI assistant. Warm terracotta accent, clean editorial layout
+- [clay](design-md/clay/DESIGN.md) Creative agency. Organic shapes, soft gradients, art-directed layout
+- [clickhouse](design-md/clickhouse/DESIGN.md) Fast analytics database. Yellow-accented, technical documentation style
+- [cohere](design-md/cohere/DESIGN.md) Enterprise AI platform. Vibrant gradients, data-rich dashboard aesthetic
+- [coinbase](design-md/coinbase/DESIGN.md) Crypto exchange. Clean blue identity, trust-focused, institutional feel
+- [composio](design-md/composio/DESIGN.md) Tool integration platform. Modern dark with colorful integration icons
+- [cursor](design-md/cursor/DESIGN.md) AI-first code editor. Sleek dark interface, gradient accents
+- [dell-1996](design-md/dell-1996/DESIGN.md) Catalog-era enterprise web. Literal black page frame, flat color-block "ribbon cards", chunky Helvetica-Black titles over Times Roman body, and hand-cut GIF stickers (NEW! bursts, award seals, beveled product photos).
+- [dji](design-md/dji/DESIGN.md) Drone and camera maker. Studio product tiles, engineering-blue pills, tight Open Sans
+- [elevenlabs](design-md/elevenlabs/DESIGN.md) AI voice platform. Dark cinematic UI, audio-waveform aesthetics
+- [expo](design-md/expo/DESIGN.md) React Native platform. Dark theme, tight letter-spacing, code-centric
+- [ferrari](design-md/ferrari/DESIGN.md) Luxury automotive. Chiaroscuro black-white editorial, Ferrari Red with extreme sparseness
+- [figma](design-md/figma/DESIGN.md) Collaborative design tool. Vibrant multi-color, playful yet professional
+- [framer](design-md/framer/DESIGN.md) Website builder. Bold black and blue, motion-first, design-forward
+- [hashicorp](design-md/hashicorp/DESIGN.md) Infrastructure automation. Enterprise-clean, black and white
+- [hp](design-md/hp/DESIGN.md) PC and printer maker. Pure white canvas, HP Electric Blue signal CTA, geometric Forma DJR Micro, blue chevron decorations
+- [ibm](design-md/ibm/DESIGN.md) Enterprise technology. Carbon design system, structured blue palette
+- [intercom](design-md/intercom/DESIGN.md) Customer messaging. Friendly blue palette, conversational UI patterns
+- [jobright](design-md/jobright/DESIGN.md) AI job-hunting platform. Spring-mint green, black pill buttons, condensed Titillium headlines
+- [kraken](design-md/kraken/DESIGN.md) Crypto trading platform. Purple-accented dark UI, data-dense dashboards
+- [lamborghini](design-md/lamborghini/DESIGN.md) Luxury automotive. True black cathedral, gold accent, LamboType custom Neo-Grotesk
+- [linear.app](design-md/linear.app/DESIGN.md) Project management for engineers. Ultra-minimal, precise, purple accent
+- [lovable](design-md/lovable/DESIGN.md) AI full-stack builder. Playful gradients, friendly dev aesthetic
+- [mastercard](design-md/mastercard/DESIGN.md) Global payments network. Warm cream canvas, orbital pill shapes, editorial warmth
+- [mercury](design-md/mercury/DESIGN.md) Startup banking platform. Ink-violet night world, indigo action pill, light custom sans
+- [meta](design-md/meta/DESIGN.md) Tech retail store. Photography-first, binary light/dark surfaces, Meta Blue CTAs
+- [minimax](design-md/minimax/DESIGN.md) AI model provider. Bold dark interface with neon accents
+- [mintlify](design-md/mintlify/DESIGN.md) Documentation platform. Clean, green-accented, reading-optimized
+- [miro](design-md/miro/DESIGN.md) Visual collaboration. Bright yellow accent, infinite canvas aesthetic
+- [mistral.ai](design-md/mistral.ai/DESIGN.md) Open-weight LLM provider. French-engineered minimalism, purple-toned
+- [mongodb](design-md/mongodb/DESIGN.md) Document database. Green leaf branding, developer documentation focus
+- [mydealz](design-md/mydealz/DESIGN.md) German deals community. Dense white-card feed, hot and cold voting pill, brand green
+- [nerdwallet](design-md/nerdwallet/DESIGN.md) Personal finance comparison platform. Deep spruce green, mint washes, near-square corners
+- [nike](design-md/nike/DESIGN.md) Athletic retail. Monochrome UI, massive uppercase Futura, full-bleed photography
+- [nintendo-2001](design-md/nintendo-2001/DESIGN.md) Y2K "console chrome" web. Brushed-periwinkle beveled metal panels, a halftone-dotted carbon nav glowing amber, outlined Arial-Black box-art wordmarks over circuit-board hero fields, and a pixel Mario welcome bubble.
+- [notion](design-md/notion/DESIGN.md) All-in-one workspace. Warm minimalism, serif headings, soft surfaces
+- [nvidia](design-md/nvidia/DESIGN.md) GPU computing. Green-black energy, technical power aesthetic
+- [ollama](design-md/ollama/DESIGN.md) Run LLMs locally. Terminal-first, monochrome simplicity
+- [opencode.ai](design-md/opencode.ai/DESIGN.md) AI coding platform. Developer-centric dark theme
+- [oracle](design-md/oracle/DESIGN.md) Enterprise cloud and database software. Warm neutral ladder, charcoal-only actions, red saved for the wordmark
+- [oura](design-md/oura/DESIGN.md) Smart ring wellness brand. Warm paper cream, editorial serif, earth-tone accents
+- [pinterest](design-md/pinterest/DESIGN.md) Visual discovery platform. Red accent, masonry grid, image-first
+- [playstation](design-md/playstation/DESIGN.md) Gaming console retail. Three-surface channel layout, cyan hover-scale interaction
+- [posthog](design-md/posthog/DESIGN.md) Product analytics. Playful hedgehog branding, developer-friendly dark UI
+- [raycast](design-md/raycast/DESIGN.md) Productivity launcher. Sleek dark chrome, vibrant gradient accents
+- [renault](design-md/renault/DESIGN.md) French automotive. Vivid aurora gradients, NouvelR proprietary typeface, zero-radius buttons
+- [replicate](design-md/replicate/DESIGN.md) Run ML models via API. Clean white canvas, code-forward
+- [resend](design-md/resend/DESIGN.md) Email API for developers. Minimal dark theme, monospace accents
+- [revolut](design-md/revolut/DESIGN.md) Digital banking. Sleek dark interface, gradient cards, fintech precision
+- [runwayml](design-md/runwayml/DESIGN.md) AI creative-tools platform with an editorial film-festival aesthetic — cinematic dark heroes, paper-white reading bands, single proprietary sans, and pure black pill CTAs.
+- [sanity](design-md/sanity/DESIGN.md) Headless content platform with a dark-first editorial marketing surface — 112px display type, IBM Plex Mono technical eyebrows, and a single coral-red accent reserved for the highest-priority CTA.
+- [sap](design-md/sap/DESIGN.md) Enterprise business software. White canvas, flat blue bands, application-frame chrome
+- [sentry](design-md/sentry/DESIGN.md) Error monitoring. Dark dashboard, data-dense, pink-purple accent
+- [shopify](design-md/shopify/DESIGN.md) E-commerce platform. Dark-first cinematic, neon green accent, ultra-light display type
+- [slack](design-md/slack/DESIGN.md) 
+- [spacex](design-md/spacex/DESIGN.md) Space technology. Stark black and white, full-bleed imagery, futuristic
+- [spotify](design-md/spotify/DESIGN.md) Music streaming. Vibrant green on dark, bold type, album-art-driven
+- [starbucks](design-md/starbucks/DESIGN.md) Coffee retail flagship. Four-tier earth-green system, warm cream canvas, proprietary SoDoSans typography
+- [stripe](design-md/stripe/DESIGN.md) Payment infrastructure. Signature purple gradients, weight-300 elegance
+- [supabase](design-md/supabase/DESIGN.md) Open-source Firebase alternative. Dark emerald theme, code-first
+- [superhuman](design-md/superhuman/DESIGN.md) Fast email client. Premium dark UI, keyboard-first, purple glow
+- [tesla](design-md/tesla/DESIGN.md) Electric vehicles. Radical subtraction, cinematic full-viewport photography, Universal Sans
+- [theverge](design-md/theverge/DESIGN.md) Tech editorial media. Acid-mint and ultraviolet accents, Manuka display type
+- [together.ai](design-md/together.ai/DESIGN.md) Open-source AI infrastructure. Technical, blueprint-style design
+- [uber](design-md/uber/DESIGN.md) Mobility platform. Bold black and white, tight type, urban energy
+- [vercel](design-md/vercel/DESIGN.md) Frontend deployment platform. Black and white precision, Geist font
+- [vodafone](design-md/vodafone/DESIGN.md) Global telecom brand. Monumental uppercase display, Vodafone Red chapter bands
+- [voltagent](design-md/voltagent/DESIGN.md) AI agent framework. Void-black canvas, emerald accent, terminal-native
+- [warp](design-md/warp/DESIGN.md) Modern terminal. Dark IDE-like interface, block-based command UI
+- [webflow](design-md/webflow/DESIGN.md) Visual web builder. Blue-accented, polished marketing site aesthetic
+- [wired](design-md/wired/DESIGN.md) Tech magazine. Paper-white broadsheet density, custom serif, ink-blue links
+- [wise](design-md/wise/DESIGN.md) International money transfer. Bright green accent, friendly and clear
+- [x.ai](design-md/x.ai/DESIGN.md) Elon Musk's AI lab. Stark monochrome, futuristic minimalism
+- [zapier](design-md/zapier/DESIGN.md) Automation platform. Warm orange, friendly illustration-driven

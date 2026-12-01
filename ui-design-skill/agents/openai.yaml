@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI_design_skill"
+  short_description: "先用五问以内明确界面设计，再按项目约定实现并验证核心操作"
+  default_prompt: "使用 $ui-design-skill 帮我设计并实现一个界面，先问清设计需求。"
